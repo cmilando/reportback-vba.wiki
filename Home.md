@@ -14,6 +14,6 @@ Macro for the Compilation of Report-backs (MCR) is a macro-enabled Microsoft Exc
 ### Disclaimer
 This program was produced by Dr. Chad Milando, Research Associate at Boston University’s School of Public Health in the Department of Environmental Health. MCR is continuing to undergo updates and improvements to further improve user engagement. Persons are welcome to use and the tool so long as proper attribution is given to original authors credit and the program is not used for commercial purposes. Credit can be attributed via the following reference: Milando, Chad. MCR…. 2021 MCR is protected under the ___ Licensing Software Agreement. This version was written and published online in March of 2021. 
 
-### Begin
-[**How to Run**](https://github.com/cmilando/reportback-vba/wiki/How-to-Run-MCR)
+### How to run MCR:
+See [**How to Run**](https://github.com/cmilando/reportback-vba/wiki/How-to-Run-MCR)
 
