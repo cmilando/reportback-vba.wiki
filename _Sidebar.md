@@ -5,3 +5,4 @@
    * [Template](https://github.com/cmilando/reportback-vba/wiki/Template)
    * [Participant results](https://github.com/cmilando/reportback-vba/wiki/Participant-results)
 1. [**Running MCR**](https://github.com/cmilando/reportback-vba/wiki/Running-MCR)
+1. [**Troubleshooting**](https://github.com/cmilando/reportback-vba/wiki/Troubleshooting)
