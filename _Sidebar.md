@@ -7,6 +7,5 @@
 1. [**Running MCR**](https://github.com/cmilando/reportback-vba/wiki/Running-MCR)
 1. [**Troubleshooting**](https://github.com/cmilando/reportback-vba/wiki/Troubleshooting)
 
-[**Appendix 1**](https://github.com/cmilando/reportback-vba/wiki/Appendix-1)
-
+[**Appendix 1**](https://github.com/cmilando/reportback-vba/wiki/Appendix-1) <br>
 [**Appendix 2**](https://github.com/cmilando/reportback-vba/wiki/Appendix-2)
