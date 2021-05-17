@@ -1,6 +1,7 @@
 ### Using MCR ###
 
 1. [**Home**](https://github.com/cmilando/reportback-vba/wiki#toc)
-1. [**How to use MCR**](https://github.com/cmilando/reportback-vba/wiki/How-to-use-MCR)
+1. [**Setup**](https://github.com/cmilando/reportback-vba/wiki/Setup)
    * [Template](https://github.com/cmilando/reportback-vba/wiki/Template)
    * [Participant results](https://github.com/cmilando/reportback-vba/wiki/Participant-results)
+1. [**Running MCR**](https://github.com/cmilando/reportback-vba/wiki/Running-MCR)
