@@ -1,1 +1,1 @@
-<information about the template>
+TO UPDATE: information about the template
