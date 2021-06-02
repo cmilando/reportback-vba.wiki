@@ -5,7 +5,7 @@ Use a preferred software to generate the individual text and numeric data that w
 
 Individualized text must be contained in a single sheet of an excel workbook, and saved as an .xlsm file. Text and numeric data must be organized with each worksheet row corresponding to an individual participant’s results, and columns representing the individualized results to be inserted into the report-back template. The first column header is the participant ID (and will be used to name the output report files) and subsequent headers must match text placeholders in the report back template. Figure 2 provides an example of how individualized text is organized and will be inserted into a template to create individualized reports. Header order does not need to match the order of the placeholders in each report. A single header title can be used to populate multiple, identical placeholders in the template file.
 
-[IMAGE]
+![image](https://drive.google.com/uc?export=view&id=1GMguELgExgn43u2LamQ8BPUHDjx7NdAU)
 
 ### Graphic data
 Use a preferred software program to generate the individual graphical image data that will be inserted into each individualized report back. Images must be saved in .jpeg format and saved with a unique name. We suggest saving all images with similar file-type names using each image’s corresponding participant id as a unique identifier for each file (eg: NO2_winteraverage_PID1, NO2_winteraverage_PID2…)  (should we talk about grouping like-images together for easy insertion into the master excel file?). 
