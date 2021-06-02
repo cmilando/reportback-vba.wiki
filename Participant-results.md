@@ -9,6 +9,8 @@ Individualized text must be contained in a single sheet of an excel workbook, an
 
 ### Graphic data
 Use a preferred software program to generate the individual graphical image data that will be inserted into each individualized report back. Images must be saved in .jpeg format and saved with a unique name. We suggest saving all images with similar file-type names using each image’s corresponding participant id as a unique identifier for each file (eg: NO2_winteraverage_PID1, NO2_winteraverage_PID2…)  (should we talk about grouping like-images together for easy insertion into the master excel file?). 
+![image](https://drive.google.com/uc?export=view&id=1KpFYBjZrA1wvqbY325Ha4HCuTy8V_80w)
+
 
 ### Compiling individualized data into a master excel file:
 Once all of the individualized text and numeric, and graphical data have been produced, it is time to compile the data into a master Excel file. Your Excel file will have two sheets. The first sheet must be renamed “Text_data”, and the second sheet must be renamed “Image_data”. If your reports do not include either text or image data, it’s okay to leave the sheets blank, MCR will still run and knows to ignore blank or absent data.
