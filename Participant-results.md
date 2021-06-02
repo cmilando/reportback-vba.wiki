@@ -8,7 +8,7 @@ Individualized text must be contained in a single sheet of an excel workbook, an
 ![image](https://drive.google.com/uc?export=view&id=1GMguELgExgn43u2LamQ8BPUHDjx7NdAU)
 
 ### Graphic data
-Use a preferred software program to generate the individual graphical image data that will be inserted into each individualized report back. Images must be saved in .jpeg format and saved with a unique name. We suggest saving all images with similar file-type names using each image’s corresponding participant id as a unique identifier for each file (eg: NO2_winteraverage_PID1, NO2_winteraverage_PID2…)  (should we talk about grouping like-images together for easy insertion into the master excel file?). 
+Use a preferred software program to generate the individual graphical image data that will be inserted into each individualized report back. Images must be saved in .jpeg format and saved with a unique name. We suggest saving all images with similar file-type names using each image’s corresponding participant id as a unique identifier for each file (eg: NO2_winteraverage_PID1, NO2_winteraverage_PID2…). Images that are similar in type should be grouped by folder. This will be helpful later when file path names of each image file will need to be inserted (or copied) into the master excel file.  
 ![image](https://drive.google.com/uc?export=view&id=1KpFYBjZrA1wvqbY325Ha4HCuTy8V_80w)
 
 
