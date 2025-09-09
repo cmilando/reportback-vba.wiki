@@ -11,6 +11,7 @@ Using MCR involves bringing together three crucial elements:
 Once these components are prepared, MCR will be ready to process them and generate your reports.
 
 **Enable Technical Setting:**  
-For MCR to work, you need to enable enable the "Microsoft PowerPoint 16.0 Object Library" within Excel's VBA editor. This allows MCR to interact with PowerPoint files. 
+For MCR to work, you need to enable enable the "Microsoft PowerPoint 16.0 Object Library" within Excel's VBA editor. This allows MCR to interact with PowerPoint files.   
 _Go to --> Developer Tab | Visual Basics| Tools | References | Microsoft Powerpoint 16.0 Object Library"_
-<img width="1165" height="305" alt="ref_lib" src="https://github.com/user-attachments/assets/dd104826-82fd-467d-aacf-c07df374823b" />
+<img width="1165" height="305" alt="ref_lib" src="https://github.com/user-attachments/assets/dd104826-82fd-467d-aacf-c07df374823b" />  
+_If you experience trouble loading the image try refreshing the page_
