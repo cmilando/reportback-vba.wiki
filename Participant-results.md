@@ -4,28 +4,23 @@ This section explains how to prepare all the unique data (numbers, text, and ima
 ## A. Generate Individualized Data   
 Any software (e.g., RStudio, Python, Excel formulas, or even manual entry) can be used to generate the specific numerical, text, and graphical results for each participant. What’s most important, is how the text and numerical data is saved and compiled. 
 ### **Numerical & Text Data** 
-* <u>Individualized text must be contained within a single sheet of an excel workbook, and saved as an .xlsm file</u>. Within the excel sheet, **column headers** correspond to the text placeholders in the report back template, and **sheet rows** are individual participants' text and numeric results. 
-* The first column header is the participant ID. It is important to keep participant ID as the first column, as it is also used to name the output report files. Subsequent headers must match text placeholders in the report back template, however they do not have to match the order of which they appear in the report template. 
-> For example: if you have text placeholders {}, {}, and {} in your template, your column headers would be: study_ID | result | text.   
-* A single header title can be used to populate multiple, identical placeholders in the template file. Figure 2 provides an example of how individualized text is organized and will be inserted into a template to create individualized reports. 
+* You will compile your data into a spreadsheet format, <u>and save it as an .xlsm file</u>. 
+* Data is organized as **one row per participant** and **columns representing each piece of individualized data**. (i.e., within the excel sheet, column headers correspond to the text placeholders in the report back template, and sheet rows are individual participants' text and numeric results). 
+* The first column header is the participant ID. It is important to keep participant ID as the first column, as it is also used to name the output report files. Subsequent headers must match the text placeholders in the report back template, however they do not have to match the order of which they appear in the report template. 
+> For example, if you have the text placeholders: {participant_name}, {average_score}, {recommendation_text}, in your template, your column headers would be: study_ID | participant_name | average score | recommendation_text.   
+* A single header title can be used to populate multiple, identical placeholders in the template file. Figure 2 provides an example of how individualized text could be organized and inserted into a template to create individualized reports. 
 
-Text and numeric data must be organized with each worksheet row corresponding to an individual participant’s results, and columns representing the individualized results to be inserted into the report-back template. The first column header is the participant ID (and will be used to name the output report files) and subsequent headers must match text placeholders in the report back template. Figure 2 provides an example of how individualized text is organized and will be inserted into a template to create individualized reports. Header order does not need to match the order of the placeholders in each report. A single header title can be used to populate multiple, identical placeholders in the template file.
+### **Graphical Data (Images)** 
+* Save your graphs, charts, or other images in .jpeg format. (e.g., NO2_image01.jpeg)
+* When saving,  give each image file a unique, descriptive name. We highly recommend including the participant ID in the filename for easy identification (e.g., NO2_winteraverage_PID1.jpg, NO2_winteraverage_PID2.jpg)
+* Group similar images into dedicated folders (e.g., a folder for "NO2 Graphs", another for "Health Charts"). This makes it much easier to manage file paths later.
 
-'Individualized data that will be inserted into each participant’s report back will need to be prepared prior to compilation. Individualized numerical, text and graphical results can be generated from participant data using any software of choice. Once produced, all numerical and text results must be saved in an excel file (.xlsx) and graphical results must be saved as images (e.g., .jpg, .tiff, .png). 
+## A. Compile Data into the Master Excel File  
+The "Master Excel File" is the single source of truth for MCR. It consolidates all your individualized text, numerical, and image path data. This Excel file must contain three specific sheets, renamed exactly as follows:
+* text_data
+* image_data
+* formatting
 
-### Compiling individualized text and numerical data:
-Use a preferred software to generate the individual text and numeric data that will be inserted into each individualized report back. For example, functions in RStuido can be used to extract each participant’s average results, and ifelse statements to produce words or sentences based on their data. Text data can also be copy-pasted or inserted by-hand – it is all up to the researcher’s discretion and time allotment. 
-
-Individualized text must be contained in a single sheet of an excel workbook, and saved as an .xlsm file. Text and numeric data must be organized with each worksheet row corresponding to an individual participant’s results, and columns representing the individualized results to be inserted into the report-back template. The first column header is the participant ID (and will be used to name the output report files) and subsequent headers must match text placeholders in the report back template. Figure 2 provides an example of how individualized text is organized and will be inserted into a template to create individualized reports. Header order does not need to match the order of the placeholders in each report. A single header title can be used to populate multiple, identical placeholders in the template file.
-
-![image](https://drive.google.com/uc?export=view&id=1GMguELgExgn43u2LamQ8BPUHDjx7NdAU)(If the image above does not load, refresh this page)
-
-### Graphic data
-Use a preferred software program to generate the individual graphical image data that will be inserted into each individualized report back. Images must be saved in .jpeg format and saved with a unique name. We suggest saving all images with similar file-type names using each image’s corresponding participant id as a unique identifier for each file (eg: NO2_winteraverage_PID1, NO2_winteraverage_PID2…). Images that are similar in type should be grouped by folder. This will be helpful later when file path names of each image file will need to be inserted (or copied) into the master excel file.  
-![image](https://drive.google.com/uc?export=view&id=1KpFYBjZrA1wvqbY325Ha4HCuTy8V_80w)
-
-
-### Compiling individualized data into a master excel file:
 Once all of the individualized text and numeric, and graphical data have been produced, it is time to compile the data into a master Excel file. Your Excel file will have three sheets. The first sheet must be renamed “text_data”, the second sheet must be renamed “image_data”, and the final sheet must be renamed "formatting". If your reports do not include either text or image data, or need further text formatting, it’s okay to leave the cells in each of the sheets blank, MCR knows to ignore blank or absent data and will still run. See Figure below as an example layout of a master Excel file, with the three sheets renamed on the bottom of the frame.
 
 ![image](https://drive.google.com/uc?export=view&id=13rvraEpY6cBuubySNJd0zLB1AL1CBV2E)
