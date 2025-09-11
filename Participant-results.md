@@ -41,7 +41,7 @@ This sheet holds all the individualized numerical and text results that MCR will
 
 > See Figure 4 above as an example of how to arrange individual participant results on the text_data sheet in the Compilation Excel file. 
 
-### Sheet 2: Image_data 
+### Sheet 2: _image_data_ 
 The Image_data sheet provides MCR with all the necessary information to locate, place, and size each individualized image in your reports.
 
 **Required Headers:** Rename the first seven columns exactly as shown below:
@@ -60,7 +60,7 @@ The Image_data sheet provides MCR with all the necessary information to locate, 
 ** Quick Tip for File Paths:** To quickly get a file path in Windows, hold Shift, right-click on the image file, and select "Copy as path." You can then paste it into Excel. You might need to remove quotes. For large numbers of images, consider using Excel formulas or a script to generate these paths automatically.
 4. & 5. **top & left:** These numerical values specify the exact coordinates (in inches) from the top and left edges of the page where the image should be placed. Please refer to Appendix 2 for further explanation on how to find out your image placement dimensions.  
 Tip for Placement: To find these coordinates, you can temporarily insert a dummy image into your template (Word/PowerPoint), position it exactly where you want, and then check its "Format Picture" or "Size and Position" settings to find its Horizontal and Vertical positioning.
-6. & 7. **height & width:** These values change the aspect ratio of your image, by defining the height and width of the image. Filling these column cells with “-1” will indicate to MCR that no changes are to be made on an image’s aspect ratio.
+6. & 7. **height & width:** These values change the aspect ratio of your image, by defining the height and width of the image (in inches). Filling these column cells with “-1” will indicate to MCR that no changes are to be made on an image’s aspect ratio.
 Recommendation: We strongly recommend saving your images at their desired size and aspect ratio before inserting them. Then, in these columns, enter -1 to maintain the image's original dimensions and aspect ratio, preventing distortion.
 
 > (See Figure X for an example of data arrangement in the image_data sheet.)
@@ -69,8 +69,10 @@ Recommendation: We strongly recommend saving your images at their desired size a
 
 
 
-#### Sheet 3: Formatting data
-The formatting data sheet is utilized if subscripting or superscripting is required for any text and numerical data present in the "text_data" sheet of the Compilation Excel file. While MCR is able to format compiled text and numeric data from the "text_data" sheet to match that of specific text placeholders in a template, MCR does have difficulty inputting sub- and superscript formats. Therefore, the "formatting" sheet can be used to help correct this. If no subscripting or superscripting is required, the "formatting" sheet can be left blank and this step can be ignored. 
+#### Sheet 3: _formatting_
+This sheet is used when you need to apply advanced text formatting like subscripts or superscripts to specific parts of the text/numerical data inserted within your text_data sheet. MCR will insert text_data to match the template's placeholder formatting, but sub/superscripts require special instructions. If no subscripting or superscripting is required, the formatting sheet can be left blank and this step can be ignored. 
+* **When to Use:** Only necessary if you need sub/superscript formatting. If not, you can leave this sheet blank.
+
 
 The first step is to include any text or numerical data in need of superscript or subscript formatting in the "text_data" sheet. Any text data that is in need of superscript or subscript formatting on the "text_data" sheet must be encased by brackets (e.g., “{“ and “}” ), similar to how text placeholders are created in a template. Any text or numeric data encased by these brackets will signify to MCR that these data need replacing. Refer to the images above to see an example of inserted text data in need of subscript and superscript formatting in the "text_data" sheet (i.e., "{H2SO4}"). 
 
