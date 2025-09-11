@@ -1,3 +1,22 @@
-Once you have compiled your master excel file and created your template, you are ready to run MCR! 
+# 3. Running MCR: Generating Your Reports
+Congratulations! Once your Compilation Excel File is prepared and your template is designed, you're ready to let MCR do its work.  
 
-Open the latest version of MCR. Upload your template. Upload your master excel file. Chose your source location file for where you would like your individualized reports to be saved. Chose your file output type (either ppt or pdf). Run MCR. A progress indicator bar will pop up, relaying the compilation progress. Depending on the length of the template and amount of individualized data, a single report can take between a few seconds to over a minute for compilation. Compiling many reports that are long with larger amounts of individualized data can take a while and may depend on a computer’s processing speed (for example, our 78 reports of 19 pages with 18 unique placeholders took 20-30 minutes to complete). After your reports have been compiled, you can check the “error” sheet to discover if you had any image files that could not be found and inserted into your individualized reports. 
+### Steps to Run MCR:
+* **Open MCR:** Launch the latest version of the MCR Excel workbook.
+* **Load Template:** Click the "Upload Template" button and select your prepared Word (.docx) or PowerPoint (.pptx) template file.
+* **Load Compilation File:** Click the "Upload Master Excel File" button and choose your Master Excel File.
+* **Choose Output Folder:** Select the destination folder where you want MCR to save the generated individualized reports.
+* **Select Output Format:** Choose your desired output format: PPT (PowerPoint) or PDF.
+* **Run MCR:** Click the "Run MCR" button to start the compilation process.
+
+### During Compilation:
+A progress indicator bar will appear, showing you the compilation status.  
+  
+**Time Estimates:** The time it takes to generate reports can vary significantly based on:
+* The length and complexity of your template.
+* The amount of individualized data (text, numbers, images).
+* Your computer's processing speed.
+* _Example:_ When we compiled 78 reports, each 19 pages long with 18 unique placeholders, it took between 20-30 minutes.
+
+### After Compilation:
+Check for Errors: After MCR finishes, it will generate an "error" sheet within the MCR workbook. Always check this sheet. It will report if any image files could not be found or inserted into the individualized reports, helping you troubleshoot issues.
