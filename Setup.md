@@ -18,4 +18,7 @@ _Go to --> Developer Tab | Visual Basics| Tools | References | Microsoft Powerpo
 _(If the image above does not load, refresh this page)_. 
   
 New excel versions may not have the Developer Tab. If you receive an error upon opening or running MCR, you may need to enable the Macro.
-_Right click on the MCR file | Properties | Check the "Unblock" box | Apply
+
+(insert image here)  
+
+_Right click on the MCR file | Properties | Check the "Unblock" box | Apply_
