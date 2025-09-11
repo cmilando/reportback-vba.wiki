@@ -58,12 +58,15 @@ The Image_data sheet provides MCR with all the necessary information to locate, 
 2. **slide (or page_number):** The page number (or slide number for PowerPoint templates) where this specific image should be inserted. For example, if you have three individualized images that you want to appear on the third, fifth, and tenth page of the template, insert a “3, 5, 10” downwards per row. 
 3. **Imgpath:** The full file path to where each individualized image is stored. MCR uses this to find and insert the image. Please reference Appendix 1 for further explanation on how to copy a file source pathway, and easy methods for auto-populating pathway rows in excel.
 ** Quick Tip for File Paths:** To quickly get a file path in Windows, hold Shift, right-click on the image file, and select "Copy as path." You can then paste it into Excel. You might need to remove quotes. For large numbers of images, consider using Excel formulas or a script to generate these paths automatically.
-4. & 5. **top & left:** These numerical values specify the exact coordinates (in points or pixels, depending on your template's units) from the top and left edges of the page where the image should be placed. Please refer to Appendix 2 for further explanation on how to find out your image placement dimensions.  
-Tip for Placement: To find these coordinates, you can temporarily insert a dummy image into your template (Word/PowerPoint), position it exactly where you want, and then check its "Format Picture" or "Size and Position" settings.
+4. & 5. **top & left:** These numerical values specify the exact coordinates (in inches) from the top and left edges of the page where the image should be placed. Please refer to Appendix 2 for further explanation on how to find out your image placement dimensions.  
+Tip for Placement: To find these coordinates, you can temporarily insert a dummy image into your template (Word/PowerPoint), position it exactly where you want, and then check its "Format Picture" or "Size and Position" settings to find its Horizontal and Vertical positioning.
 6. & 7. **height & width:** These values change the aspect ratio of your image, by defining the height and width of the image. Filling these column cells with “-1” will indicate to MCR that no changes are to be made on an image’s aspect ratio.
 Recommendation: We strongly recommend saving your images at their desired size and aspect ratio before inserting them. Then, in these columns, enter -1 to maintain the image's original dimensions and aspect ratio, preventing distortion.
 
+> (See Figure X for an example of data arrangement in the image_data sheet.)
+
 ![image](https://drive.google.com/uc?export=view&id=1t19eownwGllmo48rhTgUdPc-wdaKV2TW)
+
 
 
 #### Sheet 3: Formatting data
