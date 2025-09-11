@@ -4,7 +4,7 @@ Congratulations! Once your Compilation Excel File is prepared and your template 
 ### Steps to Run MCR:
 * **Open MCR:** Launch the latest version of the MCR Excel workbook.
 * **Load Template:** Click the "Upload Template" button and select your prepared Word (.docx) or PowerPoint (.pptx) template file.
-* **Load Compilation File:** Click the "Upload Master Excel File" button and choose your Master Excel File.
+* **Load Compilation File:** Click the "Upload Compilation Excel File" button and choose your Compilation Excel File.
 * **Choose Output Folder:** Select the destination folder where you want MCR to save the generated individualized reports.
 * **Select Output Format:** Choose your desired output format: PPT (PowerPoint) or PDF.
 * **Run MCR:** Click the "Run MCR" button to start the compilation process.
