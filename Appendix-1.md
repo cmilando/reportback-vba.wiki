@@ -11,10 +11,10 @@ WIP
 #
 
 ### How to auto-populate pathway rows in excel
-Instead of copying and pasting each file source pathway into individual rows of the master Excel file, Excel code can expedite the process by auto-populating the rows with text. This is especially useful when there are many image file source pathways that need inserting into the master Excel file. 
+Instead of copying and pasting each file source pathway into individual rows of the compilation Excel file, Excel code can expedite the process by auto-populating the rows with text. This is especially useful when there are many image file source pathways that need inserting into the compilation Excel file. 
 #### When only a single image is needed per participant ID
 * Before inserting the file source pathways, be sure to save the image files with similar file-type names and use each image’s corresponding participant id as a unique identifier for each file (eg: NO2_winteraverage_PID1, NO2_winteraverage_PID2…).
-* Open the master Excel file and click on the "image_data" tab. Be sure your participant ids are filled out under the "ID" column. 
+* Open the compilation Excel file and click on the "image_data" tab. Be sure your participant ids are filled out under the "ID" column. 
 * Open the folder that houses your individualized images. (If images are saved in multiple folders, steps XX - XX will be repeated as many times are there are unique folders). 
 * Copy the file source pathway for the first participant id listed in the "image_data" tab (eg: if the first participant id is "PID1", then copy PID1's first image from the image folder). 
 * Find the "Image Path" column header and locate the cell that corresponds to the participant id row of the copied image. Double click the cell. Type the equals (=) sign, followed by two quotation marks ("") to look like: ="" 
