@@ -12,7 +12,7 @@ MCR (Macro for the Compilation of Report-backs) is a powerful, open-source Micro
 **How Does It Work?**  
 MCR streamlines the report generation process by:
 
-1. **Extracting Data:** It pulls specific numerical, text, and graphical data for each participant from a central "Master Excel File."
+1. **Extracting Data:** It pulls specific numerical, text, and graphical data for each participant from a central "Compilation Excel File."
 2. **Populating a Template:** It then inserts this individualized data into a pre-designed report template (created in Word or PowerPoint).
 3. **Generating Reports:** Finally, MCR creates and saves a unique, personalized report for every participant.  
 
