@@ -21,8 +21,9 @@ Design: Simply leave an empty area on the page where you want an image to appear
   
 **In summary:** Design your template exactly how you want your final reports to look. For any sections that require participant-specific information, insert a bracketed text placeholder for numbers/text, or leave blank space for images. MCR will do the work of filling these areas with the individualized data to create reports for each participant.
   
-
-
-![image](https://drive.google.com/uc?export=view&id=1YguvCFo3EvZoGAkmXwLBGBlgdZtTXNbM)
+  
+  
+_Figure 1_  
+<img width="720" height="1040" alt="fig1_demo_template" src="https://github.com/user-attachments/assets/cab2f220-81c1-4eab-8085-1fcad58c61e0" /> 
 
 (If the image above does not load, refresh this page)
