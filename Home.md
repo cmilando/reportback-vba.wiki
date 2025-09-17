@@ -1,4 +1,4 @@
-# Macro for the Compilation of Report Backs (MCR)
+# 1. Macro for the Compilation of Report Backs (MCR)
 An open-source, generalizable tool designed to provide researchers in health studies with a flexible and scalable method for compiling individual reports.
 
 Corresponding author: Dr. Chad Milando (cmilando@bu.edu)
