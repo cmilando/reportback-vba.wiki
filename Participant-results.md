@@ -3,14 +3,14 @@ This section explains how to prepare all the unique data (numbers, text, and ima
 
 ## A. Generate Individualized Data   
 Any software (e.g., RStudio, Python, Excel formulas, or even manual entry) can be used to generate the specific numerical, text, and graphical results for each participant. What’s most important, is how the text and numerical data is saved and compiled. 
-### **Numerical & Text Data** 
+### <u>Numerical & Text Data</u> 
 * You will compile your data into a spreadsheet format, <u>and save it as an .xlsm file</u>. 
 * Data is organized as **one row per participant** and **columns representing each piece of individualized data**. (i.e., within the excel sheet, column headers correspond to the text placeholders in the report back template, and sheet rows are individual participants' text and numeric results). 
 * The first column header is the participant ID. It is important to keep participant ID as the first column, as it is also used to name the output report files. Subsequent headers must match the text placeholders in the report back template, however they do not have to match the order of which they appear in the report template. 
 > For example, if you have the text placeholders: {participant_name}, {average_score}, {recommendation_text}, in your template, your column headers would be: study_ID | participant_name | average score | recommendation_text.   
 * A single header title can be used to populate multiple, identical placeholders in the template file. Figure 2 provides an example of how individualized text could be organized and inserted into a template to create individualized reports. 
 
-### **Graphical Data (Images)** 
+### <u>Graphical Data (Images)</u> 
 * Save your graphs, charts, or other images in .jpeg or .png format. (e.g., NO2_image01.jpeg)
 * When saving,  give each image file a unique, descriptive name. We highly recommend including the participant ID in the filename for easy identification (e.g., NO2_winteraverage_PID1.jpg, NO2_winteraverage_PID2.jpg)
 * Group similar images into dedicated folders (e.g., a folder for "NO2 Graphs", another for "Health Charts"). This makes it much easier to manage file paths later.
@@ -29,7 +29,7 @@ The "Compilation Excel File" is the single source of truth for MCR. It consolida
   
 _Figure 2_
 
-### Sheet 1: text_data  
+### <u>Sheet 1: text_data</u>  
 This sheet holds all the individualized numerical and text results that MCR will insert into your template's placeholders.  
   
 **Structure:** 
@@ -47,7 +47,7 @@ This sheet holds all the individualized numerical and text results that MCR will
 _Figure 3_  
   
 
-### Sheet 2: image_data 
+### <u>Sheet 2: image_data</u> 
 The Image_data sheet provides MCR with all the necessary information to locate, place, and size each individualized image in your reports.
 
 **Required Headers:** Rename the first seven columns as:
@@ -76,7 +76,7 @@ The Image_data sheet provides MCR with all the necessary information to locate, 
 _Figure 4_
 
 
-### Sheet 3: formatting
+### <u>Sheet 3: formatting</u>
 This sheet is used when you need to apply subscript or superscript formatting to specific parts of the text/numerical data inserted within your _**text_data**_ sheet. While MCR will insert data from the _text_data_ sheet to match the template's placeholder formatting, it cannot accommodate sub/superscripts. That is why we created a _formatting_, sheet, so that any text/numerical data in need of sub/superscript formatting can be done in the _text_data_ sheet by the _formatting_ sheet.  If no subscripting or superscripting is required, the formatting sheet can be left blank and this step can be ignored. 
 * **When to Use:** Only necessary if you need sub/superscript formatting. If not, you can leave this sheet blank.
 
@@ -109,5 +109,5 @@ _Figure 5: bracketed words in the text_data sheet_
   
 _Figure 6: how "m3" and "H2SO4" are formatted in the formatting sheet_
 
-### Final Step:
+### <u>Final Step</u>:
 Save your Compilation excel document as an “.xlsx” file.
