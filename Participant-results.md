@@ -1,4 +1,4 @@
-# Preparing Your Participant Data   
+# 2.2. Participant Results: Preparing Your Participant Data   
 This section explains how to prepare all the unique data (numbers, text, and images) for each participant. This data will eventually be organized into a "Compilation Excel File" that MCR will use.
 
 ## A. Generate Individualized Data   
