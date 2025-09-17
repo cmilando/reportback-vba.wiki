@@ -3,7 +3,7 @@ The template is the visual foundation of your reports. It contains the layout fo
   
 **Template Guidlines**.    
 MCR will generate multiple, individualized reports from a single template file:
-* **Software:** Templates must be produced using either Microsoft Word of Microsoft PowerPoint software programs, and <u> saved as a word document (.doc) or PowerPoint slide (.ppt) </u>.  
+* **Software:** Templates must be produced using Microsoft PowerPoint software programs, and <u> saved as a PowerPoint slide deck (.ppt) </u>.  
 * **Single File:** Only one template file is needed for all participants. 
 * **Design Flexibility:** You have complete control over the template's design, length, and content.
 
