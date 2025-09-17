@@ -21,11 +21,13 @@ The "Compilation Excel File" is the single source of truth for MCR. It consolida
 * image_data
 * formatting
 
-> _See Figure X for an example layout of the Compilation Excel File with the three sheets renamed on the bottom of the fram._
+> _See Figure 2 for an example layout of the Compilation Excel File with the three sheets renamed on the bottom of the fram._
 
 **Note:** If your reports do not include images, or do not require text formatting, you can leave the **image_data** or **formatting** sheets blank. MCR is designed to ignore absent or empty data in these sheets.
 
-![image](https://drive.google.com/uc?export=view&id=13rvraEpY6cBuubySNJd0zLB1AL1CBV2E)
+<img width="943" height="252" alt="f2" src="https://github.com/user-attachments/assets/a37078f7-6ea1-4227-a780-5a83d7993faa" />  
+  
+_Figure 2_
 
 ### Sheet 1: text_data  
 This sheet holds all the individualized numerical and text results that MCR will insert into your template's placeholders.  
@@ -39,7 +41,11 @@ This sheet holds all the individualized numerical and text results that MCR will
   
 **Flexibility:** The order of your columns does not need to match the order of placeholders in your report. A single column header (and its data) can be used to populate multiple identical placeholders within your template.
 
-> See Figure 4 above as an example of how to arrange individual participant results on the text_data sheet in the Compilation Excel file. 
+> See Figure 3 as an example of how to arrange individual participant results on the text_data sheet in the Compilation Excel file. 
+<img width="830" height="179" alt="f3" src="https://github.com/user-attachments/assets/19df8536-6aae-4010-94c3-8a412186eca8" />
+  
+_Figure 3_  
+  
 
 ### Sheet 2: image_data 
 The Image_data sheet provides MCR with all the necessary information to locate, place, and size each individualized image in your reports.
@@ -63,10 +69,11 @@ The Image_data sheet provides MCR with all the necessary information to locate, 
 6. & 7. **height & width:** These values change the aspect ratio of your image, by defining the height and width of the image (in inches). Filling these column cells with “-1” will indicate to MCR that no changes are to be made on an image’s aspect ratio.
 **Recommendation:** We strongly recommend saving your images at their desired size and aspect ratio before inserting them. You can insert a dummy impact into your template at the desired aspect ratio, and then check its "Format Picture" or "Size and Position" settings to find its Height and Width Size. Enter -1 to maintain the image's original dimensions and aspect ratio in the height and width columns of the image_data sheet to prevent distortion.
 
-> (See Figure X for an example of data arrangement in the image_data sheet.)
+> See Figure 4 for an example of data arrangement in the image_data sheet.
 
-![image](https://drive.google.com/uc?export=view&id=1t19eownwGllmo48rhTgUdPc-wdaKV2TW)
-
+<img width="941" height="255" alt="f4_img_data" src="https://github.com/user-attachments/assets/14abc8d5-5313-4822-9b7d-f13b0796b7f5" />
+  
+_Figure 4_
 
 
 ### Sheet 3: formatting
@@ -91,10 +98,16 @@ This sheet is used when you need to apply subscript or superscript formatting to
 
 **Multiple Formats:** If a single text item needs multiple formatting changes (e.g., different parts subscripted, or both sub and superscript are needed), use multiple rows for that same text item, adjusting the type, start, and length columns for each specific format application. 
 
-> See the figure below for an example how "m3" and "H2SO4" were formatted so that their bracketed words in the text_data sheet were replaced with "m<sup>3</sup>" and "H<sub>2</sub>SO<sub>4</sub>" for insertion into the template.
+> See Figures 5 & 6 for an example how "m3" and "H2SO4" are formatted in the formatting sheet so that the bracketed words in the text_data sheet are replaced with "m<sup>3</sup>" and "H<sub>2</sub>SO<sub>4</sub>" for insertion into the template.
 
+<img width="830" height="179" alt="f5" src="https://github.com/user-attachments/assets/431e4328-daad-43eb-b59a-1a14f522aba3" />
+  
+_Figure 5: bracketed words in the text_data sheet_  
+  
 
-![image](https://drive.google.com/uc?export=view&id=19fsk9OujfNDyJ_xHzevh7JApKFXuo1JJ)
+<img width="970" height="283" alt="fig 6_fmt data" src="https://github.com/user-attachments/assets/7759b5ff-60d8-4e01-820a-ee4f8ebf3c23" />
+  
+_Figure 6: how "m3" and "H2SO4" are formatted in the formatting sheet_
 
 ### Final Step:
 Save your Compilation excel document as an “.xlsx” file.
