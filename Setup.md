@@ -5,7 +5,7 @@ Before you can run MCR, you'll need to prepare three main components and ensure 
 ### The Three Key Components:  
 Using MCR involves bringing together three crucial elements:
 
-1. **The Template:** This is your report's blueprint. It defines the layout, general information common to all participants, and designated spaces for personalized data. You'll create this in Microsoft Word or PowerPoint.
+1. **The Template:** This is your report's blueprint. It defines the layout, general information common to all participants, and designated spaces for personalized data. You'll create this in Microsoft PowerPoint.
 2. **Participant Data:** These are the unique numerical, text, and graphical results for each individual participant that MCR will insert into their report. 
 3. **The Compilation Excel File:** This central Excel workbook acts as a command center that MCR will source all of the individualized data from. It holds all your participant-specific data (text, numbers, and image locations) in an organized format, ready for MCR to use.
 Once these components are prepared, MCR will be ready to process them and generate your reports.
