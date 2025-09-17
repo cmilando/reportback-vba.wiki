@@ -1,3 +1,4 @@
+# 4. Troubleshooting
 1. Receiving errors when attempting to insert images (either file cannot be found or image not inserted)
     * Make sure your file exists in its specified folder
     * Double check that the file name and file pathway are correctly sourced
