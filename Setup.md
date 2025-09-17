@@ -1,4 +1,4 @@
-# Getting Started: MCR Setup Overview
+# 2. Setup: Getting Started & MCR Setup Overview
 
 Before you can run MCR, you'll need to prepare three main components and ensure a quick technical setting is enabled.
 
