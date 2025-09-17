@@ -1,4 +1,4 @@
-# 3. Template: Preparing Your Report Template  
+# 2.1. Template: Preparing Your Report Template  
 The template is the visual foundation of your reports. It contains the layout for each page of the report. This includes all of the common text, images, and layout elements that will appear in every participant's report, as well as designated spots for their unique data.  
   
 **Template Guidlines**.    
