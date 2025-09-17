@@ -23,7 +23,7 @@ Design: Simply leave an empty area on the page where you want an image to appear
   
   
   
-_Figure 1_  
-<img width="720" height="1040" alt="fig1_demo_template" src="https://github.com/user-attachments/assets/cab2f220-81c1-4eab-8085-1fcad58c61e0" /> 
-
-(If the image above does not load, refresh this page)
+ 
+<img width="480" height="693" alt="fig1_demo_template" src="https://github.com/user-attachments/assets/cab2f220-81c1-4eab-8085-1fcad58c61e0" />   
+  
+_Figure 1_ 
